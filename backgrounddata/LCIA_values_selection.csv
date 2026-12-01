@@ -11,7 +11,7 @@ Diesel (output as product);kg;0,90107;0,00248;4,14E-05;1,19458;0,0165;diesel pro
 Heavy oil (output as product);kg;0,73076;0,00163;3,60E-05;1,08229;0,01055;heavy fuel oil production, petroleum refinery operation | heavy fuel oil | Cutoff, S - Europe without Switzerland
 Caprolactam (output as product);kg;8,53345;0,02571;0,00115;3,32619;0,05717;caprolactam, production mix - DE
 Styrene (output as product);kg;3,07562;0,00826;0,00052;1,88765;0,01132;styrene production | styrene | Cutoff, S - RER
-Ethylbenzene (output as product);kg;1;1;1,00E+00;1;1;tba
+Reformat (output as product);kg;0,99058;0,00319;6,07E-03;1,15904;0,01192;reformate production, petroleum refinery operation | reformate | Cutoff, S - RER without CH
 Process gas (output as waste);kg;0,94343;0,00022;1,30E-06;0,00036;0,00015;Treatment of carboliq gas - DE (self defined)
 Residue (output as waste);kg;2,33412;0,0027;0,00016;0,58845;0,01223;treatment of refinery sludge, hazardous waste incineration, with energy recovery | refinery sludge | Cutoff, S - Europe without Switzerland
 Metals (output as product) ;kg;0,01025;2,73E-05;8,22E-07;0,00326;0,00021;market for ferrous metal, in mixed metal scrap | ferrous metal, in mixed metal scrap | Cutoff, S - Europe without Switzerland
